@@ -253,7 +253,7 @@ def get_groups():
 
 def save_groups(groups: List[schema.GroupItem]):
     devices = virt_db().get_devices()
-    dev_ids = (id[0] for id in devices)
+    dev_ids = [id[0] for id in devices]
     grs = []
     for gr in groups:
         # gr.device_ids = [id for id in gr.device_ids if id in dev_ids]
